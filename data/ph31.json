@@ -1,47 +1,23 @@
 {
   "site": "PH31",
-  "report_time": "2026-11-16 23:49:42",
+  "report_time": "2026-11-26 23:45:30",
   "persons": [
     {
       "name": "dxph31",
       "send": 0,
-      "l1_first_deposit": 56,
+      "l1_first_deposit": 13,
       "l1_per10k": 0
     },
     {
       "name": "威龙",
-      "send": 119449,
-      "l1_first_deposit": 53,
-      "l1_per10k": 4.4
-    },
-    {
-      "name": "yinyinph31261013",
-      "send": 0,
-      "l1_first_deposit": 0,
-      "l1_per10k": 0
-    },
-    {
-      "name": "xiaokph311",
-      "send": 0,
-      "l1_first_deposit": 1,
-      "l1_per10k": 0
-    },
-    {
-      "name": "paopaoph31",
-      "send": 0,
-      "l1_first_deposit": 1,
-      "l1_per10k": 0
+      "send": 50818,
+      "l1_first_deposit": 9,
+      "l1_per10k": 1.8
     },
     {
       "name": "yinyinph31",
       "send": 0,
-      "l1_first_deposit": 1,
-      "l1_per10k": 0
-    },
-    {
-      "name": "dchengph31",
-      "send": 0,
-      "l1_first_deposit": 0,
+      "l1_first_deposit": 2,
       "l1_per10k": 0
     },
     {
@@ -51,25 +27,49 @@
       "l1_per10k": 0
     },
     {
-      "name": "yoyoph31",
+      "name": "alexdx310820",
       "send": 0,
       "l1_first_deposit": 0,
       "l1_per10k": 0
     },
     {
-      "name": "caicaiph31",
+      "name": "ph31wlcs02",
       "send": 0,
       "l1_first_deposit": 0,
       "l1_per10k": 0
     },
     {
-      "name": "aweiph311",
+      "name": "xiaokph311",
       "send": 0,
       "l1_first_deposit": 0,
       "l1_per10k": 0
     },
     {
-      "name": "amuph31261013",
+      "name": "ph31wlcs01",
+      "send": 0,
+      "l1_first_deposit": 0,
+      "l1_per10k": 0
+    },
+    {
+      "name": "ph31appdx03",
+      "send": 0,
+      "l1_first_deposit": 0,
+      "l1_per10k": 0
+    },
+    {
+      "name": "ph31appdx02",
+      "send": 0,
+      "l1_first_deposit": 0,
+      "l1_per10k": 0
+    },
+    {
+      "name": "paopaoph31",
+      "send": 0,
+      "l1_first_deposit": 1,
+      "l1_per10k": 0
+    },
+    {
+      "name": "yinyinph31261013",
       "send": 0,
       "l1_first_deposit": 0,
       "l1_per10k": 0
