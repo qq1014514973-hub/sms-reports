@@ -3,46 +3,10 @@
   "report_time": "2026-11-27 23:37:58",
   "persons": [
     {
-      "name": "jilibdt888",
-      "send": 0,
-      "l1_first_deposit": 0,
-      "l1_per10k": 0
-    },
-    {
       "name": "小刀",
       "send": 66858,
       "l1_first_deposit": 11,
       "l1_per10k": 1.6
-    },
-    {
-      "name": "dxbd02",
-      "send": 0,
-      "l1_first_deposit": 5,
-      "l1_per10k": 0
-    },
-    {
-      "name": "xiaodbd022",
-      "send": 0,
-      "l1_first_deposit": 5,
-      "l1_per10k": 0
-    },
-    {
-      "name": "jilibdt000001",
-      "send": 0,
-      "l1_first_deposit": 0,
-      "l1_per10k": 0
-    },
-    {
-      "name": "bd02loki2606260810",
-      "send": 0,
-      "l1_first_deposit": 0,
-      "l1_per10k": 0
-    },
-    {
-      "name": "jilibdt001888",
-      "send": 0,
-      "l1_first_deposit": 0,
-      "l1_per10k": 0
     }
   ]
 }
