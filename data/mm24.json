@@ -1,0 +1,12 @@
+{
+  "site": "MM24",
+  "report_time": "2026-11-28 全天",
+  "persons": [
+    {
+      "name": "jack",
+      "send": 111971,
+      "l1_first_deposit": 65,
+      "l1_per10k": 5.8
+    }
+  ]
+}
