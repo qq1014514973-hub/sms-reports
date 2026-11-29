@@ -1,12 +1,12 @@
 {
   "site": "BD02",
-  "report_time": "2026-11-27 23:37:58",
+  "report_time": "2026-11-28 全天",
   "persons": [
     {
       "name": "小刀",
-      "send": 66858,
-      "l1_first_deposit": 11,
-      "l1_per10k": 1.6
+      "send": 70497,
+      "l1_first_deposit": 16,
+      "l1_per10k": 2.3
     }
   ]
 }
