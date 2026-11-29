@@ -1,0 +1,12 @@
+{
+  "site": "MM23",
+  "report_time": "2026-11-28 全天",
+  "persons": [
+    {
+      "name": "mm04sms001",
+      "send": 154758,
+      "l1_first_deposit": 181,
+      "l1_per10k": 11.7
+    }
+  ]
+}
