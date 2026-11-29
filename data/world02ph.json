@@ -1,10 +1,10 @@
 {
   "site": "WORLD02PH",
-  "report_time": "2026-11-27 全天",
+  "report_time": "2026-11-28 全天",
   "persons": [
     {
       "name": "阿真",
-      "send": 10709,
+      "send": 20,
       "l1_first_deposit": 0,
       "l1_per10k": 0.0
     }
