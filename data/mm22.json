@@ -1,30 +1,18 @@
 {
   "site": "MM22",
-  "report_time": "2026-11-27 全天",
+  "report_time": "2026-11-28 全天",
   "persons": [
     {
-      "name": "Yezi短信",
-      "send": 1263,
-      "l1_first_deposit": 31,
-      "l1_per10k": 245.4
-    },
-    {
-      "name": "jack汇总",
-      "send": 110820,
-      "l1_first_deposit": 56,
-      "l1_per10k": 5.1
-    },
-    {
       "name": "财财",
-      "send": 574945,
-      "l1_first_deposit": 103,
-      "l1_per10k": 1.8
+      "send": 276628,
+      "l1_first_deposit": 89,
+      "l1_per10k": 3.2
     },
     {
-      "name": "mm04sms001",
-      "send": 115156,
-      "l1_first_deposit": 0,
-      "l1_per10k": 0.0
+      "name": "jack",
+      "send": 227344,
+      "l1_first_deposit": 84,
+      "l1_per10k": 3.7
     }
   ]
 }
