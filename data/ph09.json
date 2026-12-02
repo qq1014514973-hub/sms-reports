@@ -1,11 +1,47 @@
 {
   "site": "PH09",
-  "report_time": "2026-10-24 14:08:50",
+  "report_time": "2026-12-01 23:52:43",
   "persons": [
+    {
+      "name": "90yyy001",
+      "send": 0,
+      "l1_first_deposit": 3,
+      "l1_per10k": 0
+    },
+    {
+      "name": "威龙",
+      "send": 20000,
+      "l1_first_deposit": 2,
+      "l1_per10k": 1
+    },
+    {
+      "name": "阿炮老后台",
+      "send": 0,
+      "l1_first_deposit": 0,
+      "l1_per10k": 0
+    },
+    {
+      "name": "amuph099",
+      "send": 0,
+      "l1_first_deposit": 0,
+      "l1_per10k": 0
+    },
+    {
+      "name": "眼镜老后台",
+      "send": 0,
+      "l1_first_deposit": 0,
+      "l1_per10k": 0
+    },
+    {
+      "name": "xixiph09dx12260810",
+      "send": 0,
+      "l1_first_deposit": 0,
+      "l1_per10k": 0
+    },
     {
       "name": "小木老后台",
       "send": 0,
-      "l1_first_deposit": 1,
+      "l1_first_deposit": 0,
       "l1_per10k": 0
     }
   ]
